@@ -1,0 +1,14 @@
+normalization:
+  nfc: true
+  unify_hamza: true
+  normalize_arabic_indic_digits: true
+  keep_diacritics: true
+  keep_punctuation: true
+  collapse_spaces: true
+
+rasterize:
+  dpi: 300
+  grayscale: true
+
+report:
+  top_k_pages: 20

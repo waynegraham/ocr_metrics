@@ -1,0 +1,22 @@
+beautifulsoup4
+lxml
+pillow
+pdf2image
+pytesseract
+easyocr
+numpy
+pandas
+python-bidi
+arabic-reshaper
+python-Levenshtein
+rapidfuzz
+psutil
+jinja2
+plotly
+markdown2
+# Optional:
+kraken
+paddleocr
+transformers
+torch
+docling
